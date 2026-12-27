@@ -2,6 +2,7 @@
 title: "L'inconnue du quai de Javel, de Philippe Jaenada"
 description: "Prix Goncourt 2026 : une contre-enquête sur la mort de Louise Cansot, en 1949."
 pubDate: "2026-12-27"
+heroImage: "/quai-de-javel.jpg"
 ---
 
 Le 6 septembre 1949, une jeune femme est retrouvée morte quai de Javel, à Paris. Elle n'a ni sac ni chaussures, et semble avoir été rhabillée à la hâte. Elle s'appelle Louise Cansot : une Bretonne de 29 ans, devenue modèle dans la capitale. Six mois plus tard, l'affaire est classée sans coupable.
